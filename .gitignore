@@ -6,3 +6,12 @@ node_modules
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+/backend/bin/
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+.DS_Store
